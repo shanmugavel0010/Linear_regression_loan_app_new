@@ -1,0 +1,44 @@
+
+==================================================
+Conda environment commands (alternative to venv)
+==================================================
+
+1. Create the environment (Python 3.11 works with scikit-learn 1.5.1)
+   conda create -n loan-app python=3.11 -y
+
+2. Activate it
+   conda activate loan-app
+
+3. Install dependencies
+   pip install -r requirements.txt
+
+4. Run the app
+   Streamlit:  streamlit run streamlit_app.py
+   Flask:      python app.py
+
+5. Leave the environment
+   conda deactivate
+
+6. Delete the environment (optional)
+   conda env remove -n loan-app
+
+7. List all environments
+   conda env list
+
+
+==================================================
+Add the environment as a Jupyter / VS Code notebook kernel
+==================================================
+(Run with the environment activated)
+
+1. Install ipykernel
+   pip install ipykernel
+
+2. Register the kernel
+   conda:  python -m ipykernel install --user --name loan-app --display-name "Python (loan-app)"
+
+4. List registered kernels
+   jupyter kernelspec list
+
+5. Remove the kernel (optional)
+   jupyter kernelspec uninstall loan-app
